@@ -1,0 +1,12 @@
+{
+  "name": "owasp-audit-skill",
+  "owner": { "name": "Sun-Wukhan" },
+  "description": "OWASP-based security audit skill for AI coding agents (customized fork of engrshoaibh/owasp-security-audit-skill)",
+  "plugins": [
+    {
+      "name": "owasp-audit",
+      "source": "./",
+      "description": "Security audit of a codebase mapped to OWASP Top 10:2025, API Top 10 and LLM Top 10, with secret, SAST, SCA and DAST tooling."
+    }
+  ]
+}

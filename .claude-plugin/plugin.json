@@ -1,0 +1,10 @@
+{
+  "name": "owasp-audit",
+  "version": "0.2.0",
+  "description": "Security audit of a codebase mapped to OWASP Top 10:2025, API Top 10 and LLM Top 10, with secret, SAST, SCA and DAST tooling. Customized fork of engrshoaibh/owasp-security-audit-skill.",
+  "author": { "name": "Sun-Wukhan" },
+  "homepage": "https://github.com/Sun-Wukhan/owasp-audit-skill",
+  "repository": "https://github.com/Sun-Wukhan/owasp-audit-skill",
+  "license": "Apache-2.0",
+  "keywords": ["security", "owasp", "audit", "sast", "sca", "dast", "llm-security"]
+}
